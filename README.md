@@ -14,7 +14,7 @@ semantic-html-seo-accessibility/
 This repository provides *code examples* and *documentation* to complement the article:  
 *"Technical SEO & Accessibility with Semantic HTML"*
 
-## 📌 Contents
+##  Contents
 - examples/
   - *non-semantic.html* → A page using only <div> and <span>
   - *semantic.html* → A page rebuilt with <header>, <nav>, <main>, <article>, <section>, <aside>, <footer>
@@ -24,7 +24,7 @@ This repository provides *code examples* and *documentation* to complement the a
   - *seo-performance.md* → Notes on measurable SEO improvements
   - *accessibility-testing.md* → Testing methodologies (WCAG, Lighthouse, WAVE, NVDA/VoiceOver)
 
-## 🚀 Usage
+##  Usage
 Open the examples/ files in your browser or editor. Compare *before vs after* structures.
 
 Run accessibility checks with:
@@ -32,7 +32,7 @@ Run accessibility checks with:
 npx lighthouse semantic.html --view
 ---
 
-### 📄 examples/non-semantic.html
+###  examples/non-semantic.html
 ```html
 <!DOCTYPE html>
 <html lang="en">
